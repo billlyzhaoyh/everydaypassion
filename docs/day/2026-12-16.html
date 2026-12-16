@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Silenus and King Midas · everydaypassion</title>
+  <link rel="stylesheet" href="/everydaypassion/static/app.css">
+  <script>
+    // Apply a pinned theme before first paint to avoid a flash.
+    (function () {
+      try {
+        var t = localStorage.getItem("edp-theme");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <span><a href="/everydaypassion/">everydaypassion</a></span>
+      <span class="links">
+        <a href="/everydaypassion/archive.html">past mornings</a>
+        
+        <button class="theme-toggle" id="theme-toggle" type="button">theme</button>
+      </span>
+    </div>
+    
+<div class="frame">
+  
+    <img src="/everydaypassion/images/cma-143845.jpg" alt="Silenus and King Midas by Giulio Bonasone">
+  
+</div>
+
+<div class="caption">
+  <h1 class="title">Silenus and King Midas</h1>
+  <p class="meta">
+    Giulio Bonasone · mid-1500s · engraving<br>
+    Cleveland Museum of Art · CC0
+  </p>
+</div>
+
+
+
+<details>
+  <summary><span class="mark">✦</span> Read about this</summary>
+  <div class="reflection-body">
+    
+      <p>In Greek mythology Silenus was an old, drunken satyr (half-man, half-goat), who visited King Midas and was graciously received. In gratitude for Midas&#39;s generous hospitality, Dionysus, the god of wine and former pupil of Silenus, granted the king one wish. Midas asked for the power to turn everything that he touched into gold. However, he soon regretted his choice, for he was unable to eat food or drink water, as they also turned to gold. Finally, Dionysus released him from the enchantment.</p>
+    
+    
+      <p class="src">Background drawn from Cleveland Museum of Art</p>
+    
+  </div>
+</details>
+
+
+
+<div class="rule"></div>
+
+<div class="poem">
+  <p class="label">Today's poem</p>
+  <h2>The Human Abstract</h2>
+  <p class="verse">Pity would be no more
+If we did not make somebody poor,
+And Mercy no more could be
+If all were as happy as we.
+
+And mutual fear brings Peace,
+Till the selfish loves increase;
+Then Cruelty knits a snare,
+And spreads his baits with care.
+
+He sits down with his holy fears,
+And waters the ground with tears;
+Then Humility takes its root
+Underneath his foot.
+
+Soon spreads the dismal shade
+Of Mystery over his head,
+And the caterpillar and fly
+Feed on the Mystery.
+
+And it bears the fruit of Deceit,
+Ruddy and sweet to eat,
+And the raven his nest has made
+In its thickest shade.
+
+The gods of the earth and sea
+Sought through nature to find this tree,
+But their search was all in vain:
+There grows one in the human Brain.</p>
+  <p class="by">William Blake · Public domain</p>
+</div>
+
+
+
+<details>
+  <summary><span class="mark">✦</span> Read about this</summary>
+  <div class="reflection-body">
+    
+      <p>&#34;The Human Abstract&#34; appears in William Blake&#39;s *Songs of Experience*, and typifies his method of exposing the hidden logic behind conventional virtues. The poem argues that Pity and Mercy depend on the existence of poverty and misery, and traces how fear, cruelty, and humility combine to grow a &#34;tree&#34; of Deceit and Mystery that exists not in nature but in &#34;the human Brain.&#34;</p>
+    
+      <p>Blake (1757–1827) was an English poet, painter, and printmaker, largely unrecognised in his lifetime but now regarded as a seminal figure of the Romantic age. He produced his poems and designs together using his own engraving methods, and his imagination he called &#34;the body of God.&#34;</p>
+    
+      <p>The poem is built in short rhymed quatrains, plain in diction but compressed in argument. Its sequence of images—the snare, the shade, the fruit, the raven&#39;s nest—dramatises how institutional religion and self-interest manufacture the very suffering they claim to relieve.</p>
+    
+    
+      <p class="src">Background drawn from PoetryDB &amp; Wikipedia</p>
+    
+  </div>
+</details>
+
+
+
+<div class="chrome">
+  <span>Wednesday · 16 December 2026</span>
+  
+</div>
+
+
+
+  </div>
+  <script>
+    (function () {
+      var btn = document.getElementById("theme-toggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var cur = document.documentElement.getAttribute("data-theme");
+        // No pin yet → follow whatever the OS shows, then flip to the opposite.
+        var isDark = cur
+          ? cur === "dark"
+          : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var next = isDark ? "paper" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        try { localStorage.setItem("edp-theme", next); } catch (e) {}
+      });
+    })();
+  </script>
+</body>
+</html>
