@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Samson og Dalila · everydaypassion</title>
+  <link rel="stylesheet" href="/everydaypassion/static/app.css">
+  <script>
+    // Apply a pinned theme before first paint to avoid a flash.
+    (function () {
+      try {
+        var t = localStorage.getItem("edp-theme");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <span><a href="/everydaypassion/">everydaypassion</a></span>
+      <span class="links">
+        <a href="/everydaypassion/archive.html">past mornings</a>
+        
+        <button class="theme-toggle" id="theme-toggle" type="button">theme</button>
+      </span>
+    </div>
+    
+<div class="frame">
+  
+    <img src="/everydaypassion/images/smk-KMSsp51.jpg" alt="Samson og Dalila by Antonio Franchi">
+  
+</div>
+
+<div class="caption">
+  <h1 class="title">Samson og Dalila</h1>
+  <p class="meta">
+    Antonio Franchi · 1649-1709 · Olie på lærred<br>
+    SMK — National Gallery of Denmark · CC0
+  </p>
+</div>
+
+
+
+<details>
+  <summary><span class="mark">✦</span> Read about this</summary>
+  <div class="reflection-body">
+    
+      <p>Antonio Franchi (active in the second half of the 17th century) worked primarily in Florence and Lucca, where he was known both as a painter and as a writer on art theory. His &#34;Samson og Dalila&#34; is an oil on canvas now in the collection of SMK — the National Gallery of Denmark.</p>
+    
+      <p>The painting treats the Old Testament episode of Samson and Delilah, a subject favored by Baroque painters for its dramatic contrast of strength and betrayal. Franchi&#39;s dates of activity, given as 1649–1709, place the work within the late Florentine Baroque, a period marked by refined technique and a taste for literary and biblical narrative among the city&#39;s painters and patrons.</p>
+    
+    
+      <p class="src">Background drawn from SMK — National Gallery of Denmark &amp; Wikipedia</p>
+    
+  </div>
+</details>
+
+
+
+<div class="rule"></div>
+
+<div class="poem">
+  <p class="label">Today's poem</p>
+  <h2>I Wandered Lonely As a Cloud</h2>
+  <p class="verse">I wandered lonely as a cloud
+That floats on high o&#39;er vales and hills,
+When all at once I saw a crowd,
+A host, of golden daffodils;
+Beside the lake, beneath the trees,
+Fluttering and dancing in the breeze.
+
+Continuous as the stars that shine
+And twinkle on the milky way,
+They stretched in never-ending line
+Along the margin of a bay:
+Ten thousand saw I at a glance,
+Tossing their heads in sprightly dance.
+
+ The waves beside them danced, but they
+Out-did the sparkling leaves in glee;
+A poet could not be but gay,
+In such a jocund company!
+I gazed—and gazed—but little thought
+What wealth the show to me had brought:
+
+For oft, when on my couch I lie
+In vacant or in pensive mood,
+They flash upon that inward eye
+Which is the bliss of solitude;
+And then my heart with pleasure fills,
+And dances with the daffodils.</p>
+  <p class="by">William Wordsworth · Public domain</p>
+</div>
+
+
+
+<details>
+  <summary><span class="mark">✦</span> Read about this</summary>
+  <div class="reflection-body">
+    
+      <p>William Wordsworth was an English Romantic poet who, with Samuel Taylor Coleridge, helped launch the Romantic Age in English literature through their joint 1798 publication Lyrical Ballads. That collaboration placed him at the center of a movement that reoriented English poetry toward nature, ordinary experience, and the workings of memory and feeling.</p>
+    
+      <p>&#34;I Wandered Lonely as a Cloud&#34; is a short lyric of four six-line stanzas, each rhyming ababcc, in regular iambic tetrameter. The poem describes the speaker coming upon a vast expanse of daffodils beside a lake, their movement compared to stars across the Milky Way and to dancing.</p>
+    
+      <p>Its central concern is less the scene itself than its afterlife in the mind. The final stanza turns inward: the remembered daffodils return in moments of idleness or reflection, flashing upon &#34;that inward eye,&#34; so that recollected nature becomes a lasting source of pleasure.</p>
+    
+    
+      <p class="src">Background drawn from PoetryDB &amp; Wikipedia</p>
+    
+  </div>
+</details>
+
+
+
+<div class="chrome">
+  <span>Monday · 28 December 2026</span>
+  
+</div>
+
+
+
+  </div>
+  <script>
+    (function () {
+      var btn = document.getElementById("theme-toggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var cur = document.documentElement.getAttribute("data-theme");
+        // No pin yet → follow whatever the OS shows, then flip to the opposite.
+        var isDark = cur
+          ? cur === "dark"
+          : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var next = isDark ? "paper" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        try { localStorage.setItem("edp-theme", next); } catch (e) {}
+      });
+    })();
+  </script>
+</body>
+</html>
