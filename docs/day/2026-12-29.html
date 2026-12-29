@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Figurstudier · everydaypassion</title>
+  <link rel="stylesheet" href="/everydaypassion/static/app.css">
+  <script>
+    // Apply a pinned theme before first paint to avoid a flash.
+    (function () {
+      try {
+        var t = localStorage.getItem("edp-theme");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <span><a href="/everydaypassion/">everydaypassion</a></span>
+      <span class="links">
+        <a href="/everydaypassion/archive.html">past mornings</a>
+        
+        <button class="theme-toggle" id="theme-toggle" type="button">theme</button>
+      </span>
+    </div>
+    
+<div class="frame">
+  
+    <img src="/everydaypassion/images/97.JPG" alt="Figurstudier by Niels Larsen Stevns">
+  
+</div>
+
+<div class="caption">
+  <h1 class="title">Figurstudier</h1>
+  <p class="meta">
+    Niels Larsen Stevns · 1896 · Blyant<br>
+    SMK — National Gallery of Denmark · CC0
+  </p>
+</div>
+
+
+
+<details>
+  <summary><span class="mark">✦</span> Read about this</summary>
+  <div class="reflection-body">
+    
+      <p>Niels Larsen Stevns (Danish, painter and sculptor) came to art through an unusual route: he first trained as a journeyman painter before attending the Kunstakademiet in Copenhagen in 1886–1887 and again in 1892–1894. This pencil sheet of figure studies (&#34;Figurstudier&#34;) dates from 1896, shortly after his formal schooling.</p>
+    
+      <p>Executed in graphite, the work belongs to the tradition of preparatory figure drawing central to academic practice. Stevns is best known for assisting Joakim Skovgaard with the decoration of Viborg Cathedral, working in a simplified style drawn from early Christian and Byzantine art.</p>
+    
+      <p>The drawing is held by the SMK — National Gallery of Denmark.</p>
+    
+    
+      <p class="src">Background drawn from SMK — National Gallery of Denmark &amp; Wikipedia</p>
+    
+  </div>
+</details>
+
+
+
+<div class="rule"></div>
+
+<div class="poem">
+  <p class="label">Today's poem</p>
+  <h2>Full of Life, Now</h2>
+  <p class="verse">FULL of life, now, compact, visible,
+I, forty years old the Eighty-third Year of The States,
+To one a century hence, or any number of centuries hence,
+To you, yet unborn, these, seeking you.
+
+When you read these, I, that was visible, am become invisible;
+Now it is you, compact, visible, realizing my poems, seeking me;
+Fancying how happy you were, if I could be with you, and become your comrade;
+Be it as if I were with you. (Be not too certain but I am now with you.)</p>
+  <p class="by">Walt Whitman · Public domain</p>
+</div>
+
+
+
+<details>
+  <summary><span class="mark">✦</span> Read about this</summary>
+  <div class="reflection-body">
+    
+      <p>Walt Whitman, often called the father of free verse, was an American poet, essayist, and journalist who became one of the most influential figures in American and world literature. He incorporated both transcendentalism and realism in his work, which was controversial in his time; his 1855 collection *Leaves of Grass* was described by some as obscene for its overt sensuality.</p>
+    
+      <p>&#34;Full of Life, Now&#34; dates the speaker precisely: forty years old in the &#34;Eighty-third Year of The States.&#34; The poem is a direct address across time, from the living, &#34;visible&#34; poet to a reader &#34;yet unborn,&#34; a century or more in the future. Whitman reverses the usual relationship between writer and audience, imagining the future reader as the one who is now present and real, seeking him through the poem.</p>
+    
+      <p>The poem turns on the paradox that reading makes the absent poet present again. Its closing line—&#34;Be not too certain but I am now with you&#34;—offers the reader a form of companionship that outlasts the poet&#39;s own life.</p>
+    
+    
+      <p class="src">Background drawn from PoetryDB &amp; Wikipedia</p>
+    
+  </div>
+</details>
+
+
+
+<div class="chrome">
+  <span>Tuesday · 29 December 2026</span>
+  
+</div>
+
+
+
+  </div>
+  <script>
+    (function () {
+      var btn = document.getElementById("theme-toggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var cur = document.documentElement.getAttribute("data-theme");
+        // No pin yet → follow whatever the OS shows, then flip to the opposite.
+        var isDark = cur
+          ? cur === "dark"
+          : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var next = isDark ? "paper" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        try { localStorage.setItem("edp-theme", next); } catch (e) {}
+      });
+    })();
+  </script>
+</body>
+</html>
